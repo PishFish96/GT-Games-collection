@@ -1,0 +1,162 @@
+<main class="game-genres">
+
+  <!-- Metroidvania -->
+  <section class="genre-card" data-color="#ff5555" onclick="window.location.href='metroidvania.html'">
+    <h2>Metroidvania</h2>
+    <div class="preview-cards">
+      <img src="Images/Metroidvania/HK2.png" alt="Hollow Knight">
+      <img src="Images/Metroidvania/DC2.png" alt="Dead Cells">
+      <img src="Images/Metroidvania/SS.jpg" alt="Hollow Knight: Silksong">
+    </div>
+  </section>
+
+  <!-- Story-Driven -->
+  <section class="genre-card" data-color="#4da6ff" onclick="window.location.href='story.html'">
+    <h2>Story-Driven</h2>
+    <div class="preview-cards">
+      <img src="Images/Story/GOW.jpg" alt="God of War (2018)">
+      <img src="Images/Story/Cyberpunk2077.jpg" alt="Cyberpunk 2077">
+      <img src="Images/Story/GOT.jpg" alt="Ghost of Tsushima">
+    </div>
+  </section>
+
+  <!-- FPS -->
+  <section class="genre-card" data-color="#ffcc00" onclick="window.location.href='fps.html'">
+    <h2>FPS</h2>
+    <div class="preview-cards">
+      <img src="Images/FPS/CS2.jpg" alt="CS2">
+      <img src="Images/FPS/Apex2.jpg" alt="Apex Legends">
+      <img src="Images/FPS/BF6.jpg" alt="Battlefield 6">
+    </div>
+  </section>
+
+  <!-- Horror -->
+  <section class="genre-card" data-color="#8b5cff" onclick="window.location.href='horror.html'">
+    <h2>Horror</h2>
+    <div class="preview-cards">
+      <img src="Images/Horror/OUTLAST.jpg" alt="Outlast">
+      <img src="Images/Horror/FT13TH.jpg" alt="Friday the 13th: The Game">
+      <img src="Images/Horror/DL.jpg" alt="Dying Light">
+    </div>
+  </section>
+
+</main>
+
+<style>
+  body {
+    background: radial-gradient(circle at center, #0d0d0f, #000);
+    font-family: 'Poppins', sans-serif;
+    color: white;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+  }
+
+  .game-genres {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+    width: 90%;
+    max-width: 700px;
+  }
+
+  .genre-card {
+    position: relative;
+    background: linear-gradient(145deg, #1a1a1d, #222229);
+    border-radius: 30px;
+    padding: 2rem;
+    cursor: pointer;
+    overflow: visible;
+    box-shadow: 0 0 15px rgba(255, 255, 255, 0.05);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+
+    width: 100%;       /* makes the card stretch full width of container */
+    height: 80px;     /* increase to make it taller, e.g. 250px or 300px */
+  }
+
+  .genre-card:hover {
+    transform: translateY(-6px) scale(1.03);
+    box-shadow: 0 0 25px rgba(255, 255, 255, 0.1);
+  }
+
+  .genre-card h2 {
+    margin-bottom: 1rem;
+    font-size: 1.6rem;
+    letter-spacing: 1px;
+  }
+
+  .preview-cards {
+    position: absolute;
+    top: 50%;
+    right: 1rem;
+    transform: translateY(-50%);
+    display: flex;
+    gap: 0.5rem;
+  }
+
+/* images card for the games */
+  .preview-cards img {
+    width: 120px;
+    height: 125px;
+    border-radius: 8px;
+    object-fit: cover;
+    opacity: 0.9;
+    transform: translateX(0) rotate(0deg);
+    box-shadow: 0 4px 10px rgba(0,0,0,0.4);
+    transition: transform 0.4s ease, opacity 0.4s ease;
+  }
+
+  .genre-card:hover .preview-cards img:nth-child(1) {
+    transform: translateX(10px) rotate(-2deg);
+    opacity: 1;
+  }
+
+  .genre-card:hover .preview-cards img:nth-child(2) {
+    transform: translateX(30px) rotate(1deg);
+    opacity: 1;
+  }
+
+  .genre-card:hover .preview-cards img:nth-child(3) {
+    transform: translateX(50px) rotate(3deg);
+    opacity: 1;
+  }
+
+  /* Neon glow by genre color */
+  .genre-card:hover::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    border-radius: 15px;
+    background: var(--glow);
+    filter: blur(25px);
+    opacity: 0.5;
+    z-index: -1;
+    transition: opacity 0.4s ease;
+  }
+
+  /* Responsive */
+  @media (max-width: 700px) {
+    .game-genres {
+      gap: 1.5rem;
+    }
+    .preview-cards {
+      position: static;
+      transform: none;
+      justify-content: center;
+    }
+    .preview-cards img {
+      width: 90px;
+      height: 55px;
+    }
+  }
+</style>
+
+<script>
+  // Dynamically set neon glow color based on data-color
+  document.querySelectorAll('.genre-card').forEach(card => {
+    const color = card.getAttribute('data-color');
+    card.style.setProperty('--glow', `radial-gradient(circle, ${color}33, transparent 70%)`);
+  });
+</script>
