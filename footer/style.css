@@ -1,0 +1,126 @@
+.science-gothic-<uniquifier> {
+  font-family: "Science Gothic", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-style: normal;
+  font-variation-settings:
+    "slnt" 0,
+    "wdth" 100,
+    "CTRS" 0;
+}
+body {
+	padding:0;
+	border:0;
+	margin:0;
+}
+h1 {
+	font-family: "Science Gothic", sans-serif;
+	font-weight:400;
+}
+.footer-container{
+	padding:0;
+	border:0;
+	margin:0;
+	position:initial;
+	background-color:black;
+	width:100%;
+	left:0;
+	bottom:0;
+	display:grid;
+	height:100px;
+	grid-template-columns:100px auto;
+	grid-template-rows: auto;
+}
+.social-media{
+	padding-left:50px;
+	background-color:black;
+	color:white;
+	display:flex;
+	align-items:center;
+	flex-direction:row;
+	grid-column:1;
+}
+.header{
+	margin-top:15px;
+	margin-right:20px;
+	margin-left:40px;
+}
+.logo-img{
+	box-shadow:0px 15px 10px whitesmoke;
+}
+.media-images{
+	margin-top:0;
+	display:flex;
+	column-gap:20px;
+	flex-direction:row;
+}
+.copyright{
+	color:white;
+	grid-column:2;
+	margin-left:auto;
+	margin-top:auto;
+}
+
+.about-container{
+	height:600px;
+	display:flex;
+	flex-direction:column;
+	background-color:grey;
+	margin-left:0px;
+	margin-bottom:0px;
+	justify-content:center;
+	align-items:center;
+	row-gap:100px;
+}
+.about-grid{
+	display:grid;
+	grid-template-columns:400px 400px 400px;
+	grid-template-rows:200px 100px;
+	align-items:center;
+	justify-items:center;
+	column-gap:20px;
+}
+.about-container h1{
+	background-color:white;
+	padding:10px 20px 10px 20px;
+	border-radius: 15px 0 15px 0;
+	font-family: "Science Gothic", sans-serif;
+	font-weight:700;
+}
+.about{
+	display:flex;
+	flex-direction:column;
+	grid-row:2;
+	text-align:center;
+}
+.about p{
+	font-family: "Science Gothic", sans-serif;
+	font-weight:400;
+}
+.about h4{
+	font-family: "Science Gothic", sans-serif;
+	font-weight:700;
+}
+.about-img{
+	display:flex;
+	align-items:center;
+	justify-content:center;
+	height:200px;
+	width:150px;
+	overflow:hidden;
+	background-color:black;
+}
+.about-img img{
+	display:block;
+	min-height:100%;
+	min-width:100%;
+}
+.card{
+	border-radius:5%;
+	box-shadow:10px 10px 5px lightblue;
+	background-color:white;
+	padding:20px 40px 40px 40px;
+	display:flexbox;
+	justify-content:center;
+	align-items:center;
+}
