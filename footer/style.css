@@ -62,7 +62,7 @@ h1 {
 }
 
 .about-container{
-	height:600px;
+	height:800px;
 	display:flex;
 	flex-direction:column;
 	background-color:grey;
